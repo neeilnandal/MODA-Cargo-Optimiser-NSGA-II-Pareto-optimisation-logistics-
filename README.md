@@ -1,5 +1,7 @@
 # MODA Cargo Optimiser: NSGA-II Pareto Optimisation for Container Loading
 
+Originally a Leiden University coursework team project. This version was rebuilt independently for GitHub.
+
 A constrained multi-objective optimisation prototype for container placement on a cargo vessel.
 
 The project uses **NSGA-II** to generate feasible loading layouts that balance unloading practicality, centre-of-gravity deviation, slot utilisation, and stacking feasibility. Instead of hiding the decision in one weighted score, it presents a Pareto front of defensible operational trade-offs.
