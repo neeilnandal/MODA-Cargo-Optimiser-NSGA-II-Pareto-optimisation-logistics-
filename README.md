@@ -116,7 +116,6 @@ MODA-Cargo-Optimiser-NSGA-II-Pareto-optimisation-logistics-/
 ├── requirements.txt
 ├── LICENSE
 ├── .gitignore
-├── MODA25A2_42.pdf
 ├── container_ship_nsga_v2.ipynb
 │
 ├── assets/
